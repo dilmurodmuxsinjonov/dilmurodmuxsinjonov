@@ -16,7 +16,7 @@
   <!-- Top bar -->
   <rect x="36" y="23" width="16" height="2" rx="1" fill="#C9A86A"/>
   <text x="62" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="2.2" fill="#B9BDC2">GITHUB TELEMETRY &#183; 12-MONTH WINDOW</text>
-  <text x="1164" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.4" fill="#9699A0">LAST ACTIVITY · 2026-12-07</text>
+  <text x="1164" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.4" fill="#9699A0">LAST ACTIVITY · 2026-12-08</text>
   <line x1="0" y1="46" x2="1200" y2="46" stroke="#FFFFFF" stroke-opacity="0.08"/>
 
   <!-- 3-Column Swiss grid dividers -->
@@ -24,18 +24,18 @@
   <line x1="790" y1="64" x2="790" y2="242" stroke="#FFFFFF" stroke-opacity="0.08"/>
 
   <!-- Column 1: Contribution Ledger -->
-  <text x="36" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="-1" fill="#F1F1EE">1,391</text>
+  <text x="36" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="-1" fill="#F1F1EE">1,416</text>
   <text x="36" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9699A0">contributions across the last 12 months</text>
 
   <line x1="36" y1="198" x2="380" y2="198" stroke="#FFFFFF" stroke-opacity="0.08"/>
 
   <text x="36" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">Commits</text>
-  <text x="190" y="180" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#F1F1EE">431</text>
+  <text x="190" y="180" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#F1F1EE">443</text>
   <text x="214" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">Pull Requests</text>
-  <text x="380" y="180" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#F1F1EE">83</text>
+  <text x="380" y="180" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#F1F1EE">89</text>
 
   <text x="36" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">Issues</text>
-  <text x="190" y="222" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#F1F1EE">79</text>
+  <text x="190" y="222" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#F1F1EE">86</text>
   <text x="214" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">Reviews</text>
   <text x="380" y="222" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#F1F1EE">38</text>
 
@@ -53,7 +53,7 @@
   <rect x="658" y="108" width="18" height="86" rx="2" fill="#C9A86A"/>
   <rect x="685" y="171" width="18" height="23" rx="2" fill="#4A4E56"/>
   <rect x="712" y="163" width="18" height="31" rx="2" fill="#4A4E56"/>
-  <rect x="739" y="166" width="18" height="28" rx="2" fill="#4A4E56"/>
+  <rect x="739" y="159" width="18" height="35" rx="2" fill="#4A4E56"/>
   <line x1="442" y1="196" x2="758" y2="196" stroke="#FFFFFF" stroke-opacity="0.08"/>
   <text x="442" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9699A0">25 public repositories · 39 stars</text>
 
@@ -61,29 +61,29 @@
   <text x="822" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="2" fill="#B9BDC2">LANGUAGE MIX</text>
   <text x="1164" y="82" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="1.4" fill="#9699A0">OWNED REPOS</text>
   <g clip-path="url(#langClip)">
-    <rect x="822" y="102" width="124" height="8" fill="#C9A86A"/>
-    <rect x="948" y="102" width="73" height="8" fill="#E6E4DE"/>
-    <rect x="1023" y="102" width="39" height="8" fill="#A3A8B0"/>
-    <rect x="1064" y="102" width="28" height="8" fill="#6F747D"/>
-    <rect x="1094" y="102" width="28" height="8" fill="#4A4E56"/>
+    <rect x="822" y="102" width="121" height="8" fill="#C9A86A"/>
+    <rect x="945" y="102" width="78" height="8" fill="#E6E4DE"/>
+    <rect x="1025" y="102" width="39" height="8" fill="#A3A8B0"/>
+    <rect x="1066" y="102" width="27" height="8" fill="#6F747D"/>
+    <rect x="1095" y="102" width="27" height="8" fill="#4A4E56"/>
     <rect x="1124" y="102" width="40" height="8" fill="#3E434C"/>
   </g>
   <rect x="822" y="129" width="8" height="8" rx="2" fill="#C9A86A"/>
   <text x="837" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">Jupyter Not…</text>
-  <text x="982" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">37.5%</text>
+  <text x="982" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">36.7%</text>
   <rect x="1004" y="129" width="8" height="8" rx="2" fill="#E6E4DE"/>
   <text x="1019" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">Python</text>
-  <text x="1164" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">21.9%</text>
+  <text x="1164" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">23.5%</text>
   <rect x="822" y="163" width="8" height="8" rx="2" fill="#A3A8B0"/>
   <text x="837" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">JavaScript</text>
-  <text x="982" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">11.9%</text>
+  <text x="982" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">11.6%</text>
   <rect x="1004" y="163" width="8" height="8" rx="2" fill="#6F747D"/>
   <text x="1019" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">HTML</text>
-  <text x="1164" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">8.4%</text>
+  <text x="1164" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">8.2%</text>
   <rect x="822" y="197" width="8" height="8" rx="2" fill="#4A4E56"/>
   <text x="837" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">GDScript</text>
-  <text x="982" y="206" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">8.3%</text>
+  <text x="982" y="206" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">8.1%</text>
   <rect x="1004" y="197" width="8" height="8" rx="2" fill="#3E434C"/>
   <text x="1019" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9BDC2">Other</text>
-  <text x="1164" y="206" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">12.1%</text>
+  <text x="1164" y="206" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#F1F1EE">11.9%</text>
 </svg>
