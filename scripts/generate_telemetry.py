@@ -62,8 +62,8 @@ query($login: String!) {
 }
 """
 
-FONT_DISPLAY = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
-FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+FONT_DISPLAY = "'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif"
+FONT_SANS = "Georgia, 'Palatino Linotype', 'Times New Roman', serif"
 FONT_MONO = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
 
@@ -91,41 +91,41 @@ class Theme:
 THEMES: dict[str, Theme] = {
     "dark": Theme(
         name="dark",
-        bg_start="#06090F",
-        bg_end="#0B111C",
-        border="#38BDF8",
-        border_opacity="0.22",
-        hairline="#94A3B8",
-        hairline_opacity="0.14",
-        text_primary="#F1F5F9",
-        text_secondary="#94A3B8",
-        text_muted="#64748B",
-        accent_cyan="#22D3EE",
-        accent_amber="#F59E0B",
-        accent_emerald="#10B981",
-        bar_mid="#38BDF8",
-        bar_low="#1E3A5F",
-        bar_zero="#151D2B",
-        lang_palette=("#22D3EE", "#F59E0B", "#10B981", "#818CF8", "#64748B", "#334155"),
+        bg_start="#16110D",
+        bg_end="#1E1711",
+        border="#C99B52",
+        border_opacity="0.48",
+        hairline="#C99B52",
+        hairline_opacity="0.22",
+        text_primary="#F4EBDA",
+        text_secondary="#CFC0A6",
+        text_muted="#9A8870",
+        accent_cyan="#D4A962",
+        accent_amber="#C4744A",
+        accent_emerald="#87A38B",
+        bar_mid="#A88450",
+        bar_low="#5C4731",
+        bar_zero="#2A2118",
+        lang_palette=("#D4A962", "#C4744A", "#87A38B", "#B8A286", "#7A654D", "#4F3F2E"),
     ),
     "light": Theme(
         name="light",
-        bg_start="#F8FAFC",
-        bg_end="#EFF4F9",
-        border="#0284C7",
-        border_opacity="0.22",
-        hairline="#94A3B8",
-        hairline_opacity="0.24",
-        text_primary="#0F172A",
-        text_secondary="#475569",
-        text_muted="#64748B",
-        accent_cyan="#0284C7",
-        accent_amber="#D97706",
-        accent_emerald="#059669",
-        bar_mid="#0284C7",
-        bar_low="#7DD3FC",
-        bar_zero="#E2E8F0",
-        lang_palette=("#0284C7", "#D97706", "#059669", "#4F46E5", "#64748B", "#94A3B8"),
+        bg_start="#F7F0E3",
+        bg_end="#EDE2CE",
+        border="#9A6E28",
+        border_opacity="0.52",
+        hairline="#9A6E28",
+        hairline_opacity="0.25",
+        text_primary="#231A12",
+        text_secondary="#524030",
+        text_muted="#826C55",
+        accent_cyan="#9A6E28",
+        accent_amber="#984928",
+        accent_emerald="#4B6950",
+        bar_mid="#9A6E28",
+        bar_low="#CBB28A",
+        bar_zero="#E3D7C3",
+        lang_palette=("#9A6E28", "#984928", "#4B6950", "#6B5642", "#9C8870", "#C8B89F"),
     ),
 }
 
