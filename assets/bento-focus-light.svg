@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Core Engineering Focus">
+  <defs>
+    <linearGradient id="bentoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF4F9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pulseNode { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes barGrow { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.45); } }
+    .p1 { animation: pulseNode 2.2s ease-in-out infinite; }
+    .p2 { animation: pulseNode 2.2s ease-in-out 0.7s infinite; }
+    .p3 { animation: pulseNode 2.2s ease-in-out 1.4s infinite; }
+    .b1 { animation: barGrow 2.0s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    .b2 { animation: barGrow 2.0s ease-in-out 0.4s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .b3 { animation: barGrow 2.0s ease-in-out 0.8s infinite; transform-box: fill-box; transform-origin: bottom; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="12" fill="url(#bentoBg)" stroke="#0284C7" stroke-opacity="0.22"/>
+  <line x1="400" y1="22" x2="400" y2="198" stroke="#94A3B8" stroke-opacity="0.24"/>
+  <line x1="800" y1="22" x2="800" y2="198" stroke="#94A3B8" stroke-opacity="0.24"/>
+
+  <!-- Module 1: AI & ML Systems -->
+  <g transform="translate(34, 30)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#0284C7">01 // AI &amp; ML SYSTEMS</text>
+    <text x="0" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Applied Intelligence</text>
+    <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Offline legal RAG agents, Uzbek NLP</text>
+    <text x="0" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">pipelines, and real-time ML classifiers.</text>
+    <text x="0" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">RAG · XGBoost · NLP · Local Agents</text>
+
+    <!-- Animated Neural Micro-Diagram -->
+    <g transform="translate(274, 4)">
+      <line x1="8" y1="12" x2="36" y2="26" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="8" y1="40" x2="36" y2="26" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="36" y1="26" x2="62" y2="14" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.2"/>
+      <line x1="36" y1="26" x2="62" y2="38" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle class="p1" cx="8" cy="12" r="4" fill="#0284C7"/>
+      <circle class="p2" cx="8" cy="40" r="4" fill="#0284C7"/>
+      <circle class="p3" cx="36" cy="26" r="5" fill="#D97706"/>
+      <circle class="p1" cx="62" cy="14" r="3.5" fill="#059669"/>
+      <circle class="p2" cx="62" cy="38" r="3.5" fill="#0284C7"/>
+    </g>
+  </g>
+
+  <!-- Module 2: Full-Stack Architecture -->
+  <g transform="translate(434, 30)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#059669">02 // FULL-STACK SYSTEMS</text>
+    <text x="0" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Resilient Platforms</text>
+    <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Double-entry commerce ledgers, async</text>
+    <text x="0" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">FastAPI backends &amp; campus systems.</text>
+    <text x="0" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">Next.js · FastAPI · PostgreSQL · Express</text>
+
+    <!-- Animated Throughput Bars -->
+    <g transform="translate(284, 8)">
+      <rect class="b1" x="0" y="14" width="9" height="28" rx="2" fill="#059669" fill-opacity="0.7"/>
+      <rect class="b2" x="15" y="4" width="9" height="38" rx="2" fill="#0284C7" fill-opacity="0.85"/>
+      <rect class="b3" x="30" y="18" width="9" height="24" rx="2" fill="#D97706" fill-opacity="0.8"/>
+      <rect class="b1" x="45" y="9" width="9" height="33" rx="2" fill="#059669"/>
+    </g>
+  </g>
+
+  <!-- Module 3: 3D & Creative Tech -->
+  <g transform="translate(834, 30)">
+    <text x="0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#D97706">03 // 3D &amp; AUTOMATION</text>
+    <text x="0" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Creative Engineering</text>
+    <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Godot voxel worlds, Three.js WebGL,</text>
+    <text x="0" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">FFmpeg alpha video &amp; CLI tooling.</text>
+    <text x="0" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">Godot · Three.js · FFmpeg · PowerShell</text>
+
+    <!-- Animated Rotating Wireframe Diamond/Cube -->
+    <g transform="translate(310, 28)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+        <rect x="-16" y="-16" width="32" height="32" rx="3" fill="none" stroke="#D97706" stroke-width="1.4"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="45 0 0" to="-315 0 0" dur="14s" repeatCount="indefinite"/>
+        <rect x="-11" y="-11" width="22" height="22" rx="2" fill="none" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.75"/>
+      </g>
+      <circle cx="0" cy="0" r="3" fill="#D97706"/>
+    </g>
+  </g>
+
+  <g stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.45" fill="none">
+    <path d="M14 20 L14 14 L20 14"/>
+    <path d="M1180 14 L1186 14 L1186 20"/>
+    <path d="M14 200 L14 206 L20 206"/>
+    <path d="M1180 206 L1186 206 L1186 200"/>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="216" viewBox="0 0 1200 216" role="img" aria-label="Core Engineering Stack">
+  <defs>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF4F9"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="215" rx="12" fill="url(#stackBg)" stroke="#0284C7" stroke-opacity="0.22"/>
+  <rect x="34" y="30" width="8" height="8" rx="2" fill="#0284C7"/>
+  <text x="50" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">LANGUAGES</text>
+  <rect x="34" y="62" width="70" height="28" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+  <circle cx="46" cy="76" r="3" fill="#0284C7"/>
+  <text x="56" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">Python</text>
+  <rect x="112" y="62" width="98" height="28" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+  <circle cx="124" cy="76" r="3" fill="#0284C7"/>
+  <text x="134" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">TypeScript</text>
+  <rect x="34" y="100" width="90" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="46" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">JavaScript</text>
+  <rect x="132" y="100" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="144" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">SQL</text>
+  <rect x="34" y="138" width="90" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="46" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">PowerShell</text>
+  <rect x="132" y="138" width="76" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="144" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">GDScript</text>
+  <line x1="308" y1="24" x2="308" y2="192" stroke="#94A3B8" stroke-opacity="0.24"/>
+  <rect x="324" y="30" width="8" height="8" rx="2" fill="#059669"/>
+  <text x="340" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">AI &amp; DATA</text>
+  <rect x="324" y="62" width="98" height="28" rx="6" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.55"/>
+  <circle cx="336" cy="76" r="3" fill="#059669"/>
+  <text x="346" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">RAG Agents</text>
+  <rect x="430" y="62" width="104" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="442" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Scikit-Learn</text>
+  <rect x="324" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="336" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">XGBoost</text>
+  <rect x="401" y="100" width="104" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="413" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">NLP / TF-IDF</text>
+  <rect x="513" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="525" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Jupyter</text>
+  <line x1="598" y1="24" x2="598" y2="192" stroke="#94A3B8" stroke-opacity="0.24"/>
+  <rect x="614" y="30" width="8" height="8" rx="2" fill="#4F46E5"/>
+  <text x="630" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">WEB &amp; SYSTEMS</text>
+  <rect x="614" y="62" width="77" height="28" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55"/>
+  <circle cx="626" cy="76" r="3" fill="#4F46E5"/>
+  <text x="636" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">Next.js</text>
+  <rect x="699" y="62" width="77" height="28" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55"/>
+  <circle cx="711" cy="76" r="3" fill="#4F46E5"/>
+  <text x="721" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">FastAPI</text>
+  <rect x="784" y="62" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="796" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">React</text>
+  <rect x="614" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="626" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Node.js</text>
+  <rect x="691" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="703" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Express</text>
+  <rect x="768" y="100" width="98" height="28" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55"/>
+  <circle cx="780" cy="114" r="3" fill="#4F46E5"/>
+  <text x="790" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">PostgreSQL</text>
+  <line x1="888" y1="24" x2="888" y2="192" stroke="#94A3B8" stroke-opacity="0.24"/>
+  <rect x="904" y="30" width="8" height="8" rx="2" fill="#D97706"/>
+  <text x="920" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">3D &amp; TOOLING</text>
+  <rect x="904" y="62" width="84" height="28" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55"/>
+  <circle cx="916" cy="76" r="3" fill="#D97706"/>
+  <text x="926" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">Three.js</text>
+  <rect x="996" y="62" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="1008" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Godot</text>
+  <rect x="1070" y="62" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="1082" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">FFmpeg</text>
+  <rect x="904" y="100" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="916" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Docker</text>
+  <rect x="978" y="100" width="118" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  
+  <text x="990" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">GitHub Actions</text>
+  <g stroke="#D97706" stroke-width="1.2" stroke-opacity="0.45" fill="none">
+    <path d="M14 20 L14 14 L20 14"/>
+    <path d="M1180 14 L1186 14 L1186 20"/>
+    <path d="M14 196 L14 202 L20 202"/>
+    <path d="M1180 202 L1186 202 L1186 196"/>
+  </g>
+</svg>

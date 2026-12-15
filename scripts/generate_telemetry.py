@@ -62,7 +62,7 @@ query($login: String!) {
 }
 """
 
-FONT_SERIF = "Georgia, 'Times New Roman', serif"
+FONT_DISPLAY = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
 FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 FONT_MONO = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
@@ -79,7 +79,9 @@ class Theme:
     text_primary: str
     text_secondary: str
     text_muted: str
-    accent_gold: str
+    accent_cyan: str
+    accent_amber: str
+    accent_emerald: str
     bar_mid: str
     bar_low: str
     bar_zero: str
@@ -89,37 +91,41 @@ class Theme:
 THEMES: dict[str, Theme] = {
     "dark": Theme(
         name="dark",
-        bg_start="#0B0B0D",
-        bg_end="#070708",
-        border="#FFFFFF",
-        border_opacity="0.10",
-        hairline="#FFFFFF",
-        hairline_opacity="0.08",
-        text_primary="#F1F1EE",
-        text_secondary="#B9BDC2",
-        text_muted="#9699A0",
-        accent_gold="#C9A86A",
-        bar_mid="#A3A8B0",
-        bar_low="#4A4E56",
-        bar_zero="#222429",
-        lang_palette=("#C9A86A", "#E6E4DE", "#A3A8B0", "#6F747D", "#4A4E56", "#3E434C"),
+        bg_start="#06090F",
+        bg_end="#0B111C",
+        border="#38BDF8",
+        border_opacity="0.22",
+        hairline="#94A3B8",
+        hairline_opacity="0.14",
+        text_primary="#F1F5F9",
+        text_secondary="#94A3B8",
+        text_muted="#64748B",
+        accent_cyan="#22D3EE",
+        accent_amber="#F59E0B",
+        accent_emerald="#10B981",
+        bar_mid="#38BDF8",
+        bar_low="#1E3A5F",
+        bar_zero="#151D2B",
+        lang_palette=("#22D3EE", "#F59E0B", "#10B981", "#818CF8", "#64748B", "#334155"),
     ),
     "light": Theme(
         name="light",
-        bg_start="#FAF8F5",
-        bg_end="#F2EEE6",
-        border="#DED8CC",
-        border_opacity="1",
-        hairline="#E2DCD0",
-        hairline_opacity="1",
-        text_primary="#141413",
-        text_secondary="#4E4D49",
-        text_muted="#64615A",
-        accent_gold="#9E7B3B",
-        bar_mid="#5D5A54",
-        bar_low="#B2AEA5",
-        bar_zero="#E4DFD5",
-        lang_palette=("#9E7B3B", "#262523", "#5D5A54", "#8A867E", "#B2AEA5", "#D6D1C7"),
+        bg_start="#F8FAFC",
+        bg_end="#EFF4F9",
+        border="#0284C7",
+        border_opacity="0.22",
+        hairline="#94A3B8",
+        hairline_opacity="0.24",
+        text_primary="#0F172A",
+        text_secondary="#475569",
+        text_muted="#64748B",
+        accent_cyan="#0284C7",
+        accent_amber="#D97706",
+        accent_emerald="#059669",
+        bar_mid="#0284C7",
+        bar_low="#7DD3FC",
+        bar_zero="#E2E8F0",
+        lang_palette=("#0284C7", "#D97706", "#059669", "#4F46E5", "#64748B", "#94A3B8"),
     ),
 }
 
@@ -268,13 +274,13 @@ def _render_cadence_bars(metrics: TelemetryMetrics, theme: Theme) -> str:
             scaled = ratio ** 0.65
             height = max(8, round(scaled * max_height))
             if count == peak:
-                fill = theme.accent_gold
+                fill = theme.accent_amber
             elif ratio >= 0.45:
                 fill = theme.bar_mid
             else:
                 fill = theme.bar_low
         y = baseline_y - height
-        bars.append(f'  <rect x="{x}" y="{y}" width="18" height="{height}" rx="2" fill="{fill}"/>')
+        bars.append(f'  <rect x="{x}" y="{y}" width="18" height="{height}" rx="3" fill="{fill}"/>')
     return "\n".join(bars)
 
 
@@ -362,45 +368,49 @@ def render_telemetry_svg(metrics: TelemetryMetrics, theme: Theme) -> str:
       <rect x="822" y="102" width="342" height="8" rx="4"/>
     </clipPath>
   </defs>
+  <style>
+    @keyframes pulseDot {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.25; }} }}
+    .live {{ animation: pulseDot 2.2s ease-in-out infinite; }}
+  </style>
 
-  <rect x="0.5" y="0.5" width="1199" height="263" rx="6" fill="url(#telemetryBg)" stroke="{theme.border}" stroke-opacity="{theme.border_opacity}"/>
+  <rect x="0.5" y="0.5" width="1199" height="263" rx="12" fill="url(#telemetryBg)" stroke="{theme.border}" stroke-opacity="{theme.border_opacity}"/>
 
   <!-- Top bar -->
-  <rect x="36" y="23" width="16" height="2" rx="1" fill="{theme.accent_gold}"/>
-  <text x="62" y="28" font-family="{FONT_MONO}" font-size="11" font-weight="500" letter-spacing="2.2" fill="{theme.text_secondary}">GITHUB TELEMETRY &#183; 12-MONTH WINDOW</text>
+  <circle class="live" cx="42" cy="24" r="4" fill="{theme.accent_emerald}"/>
+  <text x="58" y="28" font-family="{FONT_MONO}" font-size="11" font-weight="600" letter-spacing="2" fill="{theme.text_secondary}">GITHUB TELEMETRY &#183; 12-MONTH WINDOW</text>
   <text x="1164" y="28" text-anchor="end" font-family="{FONT_MONO}" font-size="11" font-weight="500" letter-spacing="1.4" fill="{theme.text_muted}">{last_act}</text>
   <line x1="0" y1="46" x2="1200" y2="46" stroke="{theme.hairline}" stroke-opacity="{theme.hairline_opacity}"/>
 
-  <!-- 3-Column Swiss grid dividers -->
+  <!-- 3-Column grid dividers -->
   <line x1="410" y1="64" x2="410" y2="242" stroke="{theme.hairline}" stroke-opacity="{theme.hairline_opacity}"/>
   <line x1="790" y1="64" x2="790" y2="242" stroke="{theme.hairline}" stroke-opacity="{theme.hairline_opacity}"/>
 
   <!-- Column 1: Contribution Ledger -->
-  <text x="36" y="114" font-family="{FONT_SERIF}" font-size="48" font-weight="400" letter-spacing="-1" fill="{theme.text_primary}">{total_str}</text>
+  <text x="36" y="114" font-family="{FONT_DISPLAY}" font-size="50" font-weight="800" letter-spacing="-1.5" fill="{theme.text_primary}">{total_str}</text>
   <text x="36" y="136" font-family="{FONT_SANS}" font-size="12" font-weight="400" fill="{theme.text_muted}">contributions across the last 12 months</text>
 
   <line x1="36" y1="198" x2="380" y2="198" stroke="{theme.hairline}" stroke-opacity="{theme.hairline_opacity}"/>
 
   <text x="36" y="180" font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{theme.text_secondary}">Commits</text>
-  <text x="190" y="180" text-anchor="end" font-family="{FONT_MONO}" font-size="14" font-weight="600" fill="{theme.text_primary}">{commits_str}</text>
+  <text x="190" y="180" text-anchor="end" font-family="{FONT_MONO}" font-size="14" font-weight="600" fill="{theme.accent_cyan}">{commits_str}</text>
   <text x="214" y="180" font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{theme.text_secondary}">Pull Requests</text>
-  <text x="380" y="180" text-anchor="end" font-family="{FONT_MONO}" font-size="14" font-weight="600" fill="{theme.text_primary}">{prs_str}</text>
+  <text x="380" y="180" text-anchor="end" font-family="{FONT_MONO}" font-size="14" font-weight="600" fill="{theme.accent_emerald}">{prs_str}</text>
 
   <text x="36" y="222" font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{theme.text_secondary}">Issues</text>
-  <text x="190" y="222" text-anchor="end" font-family="{FONT_MONO}" font-size="14" font-weight="600" fill="{theme.text_primary}">{issues_str}</text>
+  <text x="190" y="222" text-anchor="end" font-family="{FONT_MONO}" font-size="14" font-weight="600" fill="{theme.accent_amber}">{issues_str}</text>
   <text x="214" y="222" font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{theme.text_secondary}">Reviews</text>
   <text x="380" y="222" text-anchor="end" font-family="{FONT_MONO}" font-size="14" font-weight="600" fill="{theme.text_primary}">{reviews_str}</text>
 
   <!-- Column 2: 12-Week Cadence -->
-  <text x="442" y="82" font-family="{FONT_MONO}" font-size="10" font-weight="600" letter-spacing="2" fill="{theme.text_secondary}">12-WEEK CADENCE</text>
-  <text x="758" y="82" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="500" letter-spacing="1.4" fill="{theme.accent_gold}">{peak_label}</text>
+  <text x="442" y="82" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" letter-spacing="2" fill="{theme.text_secondary}">12-WEEK CADENCE</text>
+  <text x="758" y="82" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="{theme.accent_amber}">{peak_label}</text>
 {cadence_bars}
   <line x1="442" y1="196" x2="758" y2="196" stroke="{theme.hairline}" stroke-opacity="{theme.hairline_opacity}"/>
   <text x="442" y="226" font-family="{FONT_SANS}" font-size="12" font-weight="400" fill="{theme.text_muted}">{repo_summary}</text>
 
   <!-- Column 3: Language Mix -->
-  <text x="822" y="82" font-family="{FONT_MONO}" font-size="10" font-weight="600" letter-spacing="2" fill="{theme.text_secondary}">LANGUAGE MIX</text>
-  <text x="1164" y="82" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="500" letter-spacing="1.4" fill="{theme.text_muted}">OWNED REPOS</text>
+  <text x="822" y="82" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" letter-spacing="2" fill="{theme.text_secondary}">LANGUAGE MIX</text>
+  <text x="1164" y="82" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="{theme.accent_cyan}">OWNED REPOS</text>
 {lang_block}
 </svg>
 """
