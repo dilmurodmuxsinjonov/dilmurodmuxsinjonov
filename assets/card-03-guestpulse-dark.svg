@@ -1,60 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="588" height="216" viewBox="0 0 588 216" role="img" aria-label="GuestPulse AI — UZBEK NLP ANALYTICS">
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="224" viewBox="0 0 588 224" role="img" aria-label="GuestPulse AI">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#06090F"/>
-      <stop offset="100%" stop-color="#0B111C"/>
+    <linearGradient id="opusBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16110D"/>
+      <stop offset="100%" stop-color="#1E1711"/>
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="587" height="215" rx="12" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.22"/>
-  <!-- Left Accent Bar -->
-  <rect x="0.5" y="24" width="3" height="44" rx="1.5" fill="#F59E0B"/>
+  <rect x="0.75" y="0.75" width="586.5" height="222.5" rx="12" fill="url(#opusBg)" stroke="#C99B52" stroke-opacity="0.48"/>
+  <rect x="7" y="7" width="574" height="210" rx="7" fill="none" stroke="#C99B52" stroke-opacity="0.18"/>
+  <polygon points="11,8 14,11 11,14 8,11" fill="#D4A962" fill-opacity="0.72"/>
+  <polygon points="577,8 580,11 577,14 574,11" fill="#D4A962" fill-opacity="0.72"/>
+  <polygon points="11,210 14,213 11,216 8,213" fill="#D4A962" fill-opacity="0.72"/>
+  <polygon points="577,210 580,213 577,216 574,213" fill="#D4A962" fill-opacity="0.72"/>
 
-  <!-- Header Row -->
-  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#F59E0B">SYS-03</text>
-  <text x="80" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#64748B">// UZBEK NLP ANALYTICS</text>
+  <!-- Folio Header -->
+  <text x="30" y="38" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#C4744A">OPUS III</text>
+  <text x="108" y="38" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="1.8" fill="#9A8870">&#183;  UZBEK NLP ANALYTICS</text>
 
-  <rect x="496" y="18" width="66" height="22" rx="5" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.4"/>
-  <text x="529" y="32.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#F59E0B">ACTIVE</text>
+  <rect x="490" y="21" width="68" height="22" rx="5" fill="#1F1812" stroke="#C99B52" stroke-opacity="0.45"/>
+  <text x="524" y="36" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11" font-weight="600" letter-spacing="1" fill="#C4744A">CODEX</text>
 
   <!-- Title & Description -->
-  <text x="28" y="74" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#F1F5F9">GuestPulse AI</text>
-  <text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Uzbek customer review sentiment &amp; business-aspect</text>
-  <text x="28" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">analytics engine with interactive KPI dashboard.</text>
+  <text x="30" y="80" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#F4EBDA">GuestPulse AI</text>
+  <text x="30" y="112" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="13.5" fill="#CFC0A6">Uzbek customer review sentiment &amp; business-aspect</text>
+  <text x="30" y="133" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="13.5" fill="#CFC0A6">analytics engine with interactive executive dashboard.</text>
 
-  <!-- Animated Vector Emblem -->
-  <g transform="translate(458, 66)" opacity="0.9">
-    <rect x="0" y="24" width="9" height="32" rx="2.5" fill="#F59E0B" fill-opacity="0.55">
-      <animate attributeName="height" values="18;38;18" dur="2.1s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="38;18;38" dur="2.1s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="15" y="10" width="9" height="46" rx="2.5" fill="#F59E0B">
-      <animate attributeName="height" values="46;20;46" dur="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="10;36;10" dur="2.4s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="30" y="18" width="9" height="38" rx="2.5" fill="#22D3EE">
-      <animate attributeName="height" values="26;48;26" dur="1.9s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="30;8;30" dur="1.9s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="45" y="28" width="9" height="28" rx="2.5" fill="#F59E0B" fill-opacity="0.75">
-      <animate attributeName="height" values="34;16;34" dur="2.6s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="22;40;22" dur="2.6s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="60" y="16" width="9" height="40" rx="2.5" fill="#10B981">
-      <animate attributeName="height" values="20;42;20" dur="2.2s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="36;14;36" dur="2.2s" repeatCount="indefinite"/>
-    </rect>
+  <!-- Da Vinci Ink Geometric Study -->
+  <g transform="translate(494, 96)" opacity="0.84" fill="none" stroke="#C4744A">
+    <rect x="-34" y="-22" width="68" height="44" stroke-width="0.9" stroke-opacity="0.35"/>
+    <line x1="8" y1="-22" x2="8" y2="22" stroke-width="0.8" stroke-opacity="0.3"/>
+    <line x1="8" y1="4" x2="34" y2="4" stroke-width="0.8" stroke-opacity="0.3"/>
+    <path d="M -34 22 A 42 42 0 0 1 8 -20 A 26 26 0 0 1 34 6 A 16 16 0 0 1 18 22 A 10 10 0 0 1 8 12 A 6 6 0 0 1 14 6"
+          stroke-width="1.5" stroke-opacity="0.85"/>
+    <circle cx="14" cy="6" r="3" fill="#D4A962" stroke="none"/>
   </g>
 
-  <!-- Divider & Tags -->
-  <line x1="28" y1="152" x2="560" y2="152" stroke="#94A3B8" stroke-opacity="0.14"/>
-  <rect x="28" y="168" width="62" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
-  <text x="59.0" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">Python</text>
-  <rect x="98" y="168" width="56" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
-  <text x="126.0" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">NLP</text>
-  <rect x="162" y="168" width="62" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
-  <text x="193.0" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">TF-IDF</text>
-  <rect x="232" y="168" width="69" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
-  <text x="266.5" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">FastAPI</text>
-  <text x="560" y="184" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#F59E0B">INSPECT &#8599;</text>
+  <!-- Divider & Craft Tags -->
+  <line x1="30" y1="156" x2="558" y2="156" stroke="#C99B52" stroke-opacity="0.22"/>
+  <rect x="30" y="172" width="65" height="24" rx="5" fill="#1F1812" stroke="#4A3A28"/>
+  <text x="62.6" y="188" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#CFC0A6">Python</text>
+  <rect x="103" y="172" width="58" height="24" rx="5" fill="#1F1812" stroke="#4A3A28"/>
+  <text x="132.2" y="188" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#CFC0A6">NLP</text>
+  <rect x="169" y="172" width="65" height="24" rx="5" fill="#1F1812" stroke="#4A3A28"/>
+  <text x="201.8" y="188" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#CFC0A6">TF-IDF</text>
+  <rect x="242" y="172" width="72" height="24" rx="5" fill="#1F1812" stroke="#4A3A28"/>
+  <text x="278.6" y="188" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#CFC0A6">FastAPI</text>
+  <text x="558" y="188" text-anchor="end" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" letter-spacing="0.6" fill="#C4744A">Explore &#8599;</text>
 </svg>

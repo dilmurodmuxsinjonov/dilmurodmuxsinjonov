@@ -1,92 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="216" viewBox="0 0 1200 216" role="img" aria-label="Core Engineering Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="Instruments and Craft — Core Stack">
   <defs>
     <linearGradient id="stackBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#EFF4F9"/>
+      <stop offset="0%" stop-color="#F7F0E3"/>
+      <stop offset="100%" stop-color="#EDE2CE"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="1199" height="215" rx="12" fill="url(#stackBg)" stroke="#0284C7" stroke-opacity="0.22"/>
-  <rect x="34" y="30" width="8" height="8" rx="2" fill="#0284C7"/>
-  <text x="50" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">LANGUAGES</text>
-  <rect x="34" y="62" width="70" height="28" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
-  <circle cx="46" cy="76" r="3" fill="#0284C7"/>
-  <text x="56" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">Python</text>
-  <rect x="112" y="62" width="98" height="28" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
-  <circle cx="124" cy="76" r="3" fill="#0284C7"/>
-  <text x="134" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">TypeScript</text>
-  <rect x="34" y="100" width="90" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="12" fill="url(#stackBg)" stroke="#9A6E28" stroke-opacity="0.52"/>
+  <rect x="7" y="7" width="1186" height="210" rx="7" fill="none" stroke="#9A6E28" stroke-opacity="0.20"/>
+  <polygon points="12,9 15,12 12,15 9,12" fill="#9A6E28" fill-opacity="0.72"/>
+  <polygon points="1188,9 1191,12 1188,15 1185,12" fill="#9A6E28" fill-opacity="0.72"/>
+  <polygon points="12,209 15,212 12,215 9,212" fill="#9A6E28" fill-opacity="0.72"/>
+  <polygon points="1188,209 1191,212 1188,215 1185,212" fill="#9A6E28" fill-opacity="0.72"/>
+  <polygon points="40,34 44,38 40,42 36,38" fill="#9A6E28"/>
+  <text x="52" y="42" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#9A6E28">LANGUAGES</text>
+  <rect x="36" y="64" width="71" height="28" rx="6" fill="#FAF4E8" stroke="#9A6E28" stroke-opacity="0.7"/>
+  <polygon points="48,75 51,78 48,81 45,78" fill="#9A6E28"/>
+  <text x="58" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#231A12">Python</text>
+  <rect x="115" y="64" width="100" height="28" rx="6" fill="#FAF4E8" stroke="#9A6E28" stroke-opacity="0.7"/>
+  <polygon points="127.2,75 130.2,78 127.2,81 124.2,78" fill="#9A6E28"/>
+  <text x="137" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#231A12">TypeScript</text>
+  <rect x="36" y="102" width="92" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="46" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">JavaScript</text>
-  <rect x="132" y="100" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="48" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">JavaScript</text>
+  <rect x="136" y="102" width="66" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="144" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">SQL</text>
-  <rect x="34" y="138" width="90" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="148" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">SQL</text>
+  <rect x="36" y="140" width="92" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="46" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">PowerShell</text>
-  <rect x="132" y="138" width="76" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="48" y="158.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">PowerShell</text>
+  <rect x="136" y="140" width="78" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="144" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">GDScript</text>
-  <line x1="308" y1="24" x2="308" y2="192" stroke="#94A3B8" stroke-opacity="0.24"/>
-  <rect x="324" y="30" width="8" height="8" rx="2" fill="#059669"/>
-  <text x="340" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">AI &amp; DATA</text>
-  <rect x="324" y="62" width="98" height="28" rx="6" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.55"/>
-  <circle cx="336" cy="76" r="3" fill="#059669"/>
-  <text x="346" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">RAG Agents</text>
-  <rect x="430" y="62" width="104" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="148" y="158.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">GDScript</text>
+  <line x1="308" y1="26" x2="308" y2="198" stroke="#9A6E28" stroke-opacity="0.25"/>
+  <polygon points="328,34 332,38 328,42 324,38" fill="#4B6950"/>
+  <text x="340" y="42" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#4B6950">INTELLIGENCE</text>
+  <rect x="324" y="64" width="100" height="28" rx="6" fill="#FAF4E8" stroke="#4B6950" stroke-opacity="0.7"/>
+  <polygon points="336,75 339,78 336,81 333,78" fill="#4B6950"/>
+  <text x="346" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#231A12">RAG Agents</text>
+  <rect x="432" y="64" width="106" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="442" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Scikit-Learn</text>
-  <rect x="324" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="444" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">Scikit-Learn</text>
+  <rect x="324" y="102" width="70" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="336" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">XGBoost</text>
-  <rect x="401" y="100" width="104" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="336" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">XGBoost</text>
+  <rect x="402" y="102" width="85" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="413" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">NLP / TF-IDF</text>
-  <rect x="513" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="414" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">Uzbek NLP</text>
+  <rect x="495" y="102" width="70" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="525" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Jupyter</text>
-  <line x1="598" y1="24" x2="598" y2="192" stroke="#94A3B8" stroke-opacity="0.24"/>
-  <rect x="614" y="30" width="8" height="8" rx="2" fill="#4F46E5"/>
-  <text x="630" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">WEB &amp; SYSTEMS</text>
-  <rect x="614" y="62" width="77" height="28" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55"/>
-  <circle cx="626" cy="76" r="3" fill="#4F46E5"/>
-  <text x="636" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">Next.js</text>
-  <rect x="699" y="62" width="77" height="28" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55"/>
-  <circle cx="711" cy="76" r="3" fill="#4F46E5"/>
-  <text x="721" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">FastAPI</text>
-  <rect x="784" y="62" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="507" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">Jupyter</text>
+  <line x1="596" y1="26" x2="596" y2="198" stroke="#9A6E28" stroke-opacity="0.25"/>
+  <polygon points="616,34 620,38 616,42 612,38" fill="#984928"/>
+  <text x="628" y="42" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#984928">ARCHITECTURE</text>
+  <rect x="612" y="64" width="78" height="28" rx="6" fill="#FAF4E8" stroke="#984928" stroke-opacity="0.7"/>
+  <polygon points="624,75 627,78 624,81 621,78" fill="#984928"/>
+  <text x="634" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#231A12">Next.js</text>
+  <rect x="698" y="64" width="78" height="28" rx="6" fill="#FAF4E8" stroke="#984928" stroke-opacity="0.7"/>
+  <polygon points="710.4,75 713.4,78 710.4,81 707.4,78" fill="#984928"/>
+  <text x="720" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#231A12">FastAPI</text>
+  <rect x="785" y="64" width="66" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="796" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">React</text>
-  <rect x="614" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="797" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">React</text>
+  <rect x="612" y="102" width="70" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="626" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Node.js</text>
-  <rect x="691" y="100" width="69" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="624" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">Node.js</text>
+  <rect x="690" y="102" width="70" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="703" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Express</text>
-  <rect x="768" y="100" width="98" height="28" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55"/>
-  <circle cx="780" cy="114" r="3" fill="#4F46E5"/>
-  <text x="790" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">PostgreSQL</text>
-  <line x1="888" y1="24" x2="888" y2="192" stroke="#94A3B8" stroke-opacity="0.24"/>
-  <rect x="904" y="30" width="8" height="8" rx="2" fill="#D97706"/>
-  <text x="920" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#475569">3D &amp; TOOLING</text>
-  <rect x="904" y="62" width="84" height="28" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55"/>
-  <circle cx="916" cy="76" r="3" fill="#D97706"/>
-  <text x="926" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F172A">Three.js</text>
-  <rect x="996" y="62" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="702" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">Express</text>
+  <rect x="769" y="102" width="100" height="28" rx="6" fill="#FAF4E8" stroke="#984928" stroke-opacity="0.7"/>
+  <polygon points="780.8,113 783.8,116 780.8,119 777.8,116" fill="#984928"/>
+  <text x="791" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#231A12">PostgreSQL</text>
+  <line x1="884" y1="26" x2="884" y2="198" stroke="#9A6E28" stroke-opacity="0.25"/>
+  <polygon points="904,34 908,38 904,42 900,38" fill="#9A6E28"/>
+  <text x="916" y="42" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#9A6E28">ATELIER &amp; 3D</text>
+  <rect x="900" y="64" width="86" height="28" rx="6" fill="#FAF4E8" stroke="#9A6E28" stroke-opacity="0.7"/>
+  <polygon points="912,75 915,78 912,81 909,78" fill="#9A6E28"/>
+  <text x="922" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="700" fill="#231A12">Three.js</text>
+  <rect x="994" y="64" width="66" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="1008" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Godot</text>
-  <rect x="1070" y="62" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="1006" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">Godot</text>
+  <rect x="1068" y="64" width="66" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="1082" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">FFmpeg</text>
-  <rect x="904" y="100" width="66" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="1080" y="82.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">FFmpeg</text>
+  <rect x="900" y="102" width="66" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="916" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">Docker</text>
-  <rect x="978" y="100" width="118" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-opacity="1"/>
+  <text x="912" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">Docker</text>
+  <rect x="974" y="102" width="121" height="28" rx="6" fill="#FAF4E8" stroke="#CBB799" stroke-opacity="0.85"/>
   
-  <text x="990" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#475569">GitHub Actions</text>
-  <g stroke="#D97706" stroke-width="1.2" stroke-opacity="0.45" fill="none">
-    <path d="M14 20 L14 14 L20 14"/>
-    <path d="M1180 14 L1186 14 L1186 20"/>
-    <path d="M14 196 L14 202 L20 202"/>
-    <path d="M1180 202 L1186 202 L1186 196"/>
-  </g>
+  <text x="986" y="120.5" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#524030">GitHub Actions</text>
 </svg>
