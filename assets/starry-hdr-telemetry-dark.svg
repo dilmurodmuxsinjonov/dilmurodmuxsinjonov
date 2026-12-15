@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="III ANNALS &amp; TELEMETRY">
-  <line x1="20" y1="28" x2="1180" y2="28" stroke="#6CA4DC" stroke-opacity="0.40" stroke-width="1"/>
-  <line x1="20" y1="31" x2="1180" y2="31" stroke="#F6C945" stroke-opacity="0.18" stroke-width="1"/>
-  <rect x="330" y="6" width="540" height="44" rx="8" fill="#0B162C"/>
-  <polygon points="358,22 360,26 364,28 360,30 358,34 356,30 352,28 356,26" fill="#F6C945"/>
-  <polygon points="842,22 844,26 848,28 844,30 842,34 840,30 836,28 840,26" fill="#F6C945"/>
-  <text x="600" y="25" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" letter-spacing="3.2" fill="#F6C945">III  &#183;  ANNALS &amp; TELEMETRY</text>
-  <text x="600" y="43" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" letter-spacing="0.8" fill="#9EB8DA">Twelve-Month Ledger &#8212; Synced Daily</text>
-</svg>
