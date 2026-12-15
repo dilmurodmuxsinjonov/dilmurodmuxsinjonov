@@ -431,7 +431,7 @@ def main() -> int:
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     for theme_key, theme in THEMES.items():
-        output_path = ASSETS_DIR / f"starry-telemetry-{theme_key}.svg"
+        output_path = ASSETS_DIR / f"starry-v2-telemetry-{theme_key}.svg"
         svg_content = render_telemetry_svg(metrics, theme)
         output_path.write_text(svg_content, encoding="utf-8", newline="\n")
         ET.parse(output_path)
