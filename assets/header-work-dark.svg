@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="II OPERA SELECTA">
-  <line x1="20" y1="28" x2="1180" y2="28" stroke="#C99B52" stroke-opacity="0.38" stroke-width="1"/>
-  <line x1="20" y1="31" x2="1180" y2="31" stroke="#C99B52" stroke-opacity="0.14" stroke-width="1"/>
-  <rect x="330" y="6" width="540" height="44" rx="8" fill="#16110D"/>
-  <polygon points="354,28 360,23 366,28 360,33" fill="#D4A962" fill-opacity="0.8"/>
-  <polygon points="834,28 840,23 846,28 840,33" fill="#D4A962" fill-opacity="0.8"/>
-  <text x="600" y="25" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" letter-spacing="3.2" fill="#D4A962">II  &#183;  OPERA SELECTA</text>
-  <text x="600" y="43" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" letter-spacing="0.8" fill="#9A8870">Six Featured Works &amp; Experiments</text>
-</svg>
