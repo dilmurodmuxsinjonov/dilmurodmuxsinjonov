@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="146" viewBox="0 0 1200 146" role="img" aria-label="AI, Tools and Capabilities">
+  <defs>
+    <radialGradient id="cg0" cx="15%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0E1729" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="284.5" height="144.5" rx="14" fill="#0E1729" stroke="#2DD4BF" stroke-opacity="0.34"/>
+  <rect x="0.75" y="0.75" width="284.5" height="144.5" rx="14" fill="url(#cg0)"/>
+  <rect x="20" y="20" width="38" height="34" rx="9" fill="#14223B" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <text x="39" y="41.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#2DD4BF">AI</text>
+  <text x="20" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">AI Integration</text>
+  <text x="20" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Offline RAG agents, Uzbek NLP,</text>
+  <text x="20" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">automation &amp; intelligent tools.</text>  <defs>
+    <radialGradient id="cg1" cx="15%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0E1729" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="304.75" y="0.75" width="284.5" height="144.5" rx="14" fill="#0E1729" stroke="#EAB95D" stroke-opacity="0.34"/>
+  <rect x="304.75" y="0.75" width="284.5" height="144.5" rx="14" fill="url(#cg1)"/>
+  <rect x="324" y="20" width="38" height="34" rx="9" fill="#14223B" stroke="#EAB95D" stroke-opacity="0.5"/>
+  <text x="343" y="41.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#EAB95D">&lt;/&gt;</text>
+  <text x="324" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Full-Stack Systems</text>
+  <text x="324" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Modern, scalable &amp; production-</text>
+  <text x="324" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">ready web &amp; ledger platforms.</text>  <defs>
+    <radialGradient id="cg2" cx="15%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0E1729" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="608.75" y="0.75" width="284.5" height="144.5" rx="14" fill="#0E1729" stroke="#A78BFA" stroke-opacity="0.34"/>
+  <rect x="608.75" y="0.75" width="284.5" height="144.5" rx="14" fill="url(#cg2)"/>
+  <rect x="628" y="20" width="38" height="34" rx="9" fill="#14223B" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <text x="647" y="41.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#A78BFA">3D</text>
+  <text x="628" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">UI/UX &amp; 3D Craft</text>
+  <text x="628" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Editorial interfaces, Three.js</text>
+  <text x="628" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">scenes &amp; Godot 3D worlds.</text>  <defs>
+    <radialGradient id="cg3" cx="15%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0E1729" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="912.75" y="0.75" width="284.5" height="144.5" rx="14" fill="#0E1729" stroke="#38BDF8" stroke-opacity="0.34"/>
+  <rect x="912.75" y="0.75" width="284.5" height="144.5" rx="14" fill="url(#cg3)"/>
+  <rect x="932" y="20" width="38" height="34" rx="9" fill="#14223B" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="951" y="41.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">CI</text>
+  <text x="932" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">DevOps &amp; Pipelines</text>
+  <text x="932" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">FFmpeg alpha video, Docker</text>
+  <text x="932" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">&amp; GitHub Actions automation.</text>
+</svg>
