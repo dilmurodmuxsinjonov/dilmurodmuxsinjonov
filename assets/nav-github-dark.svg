@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="152" height="38" viewBox="0 0 152 38" role="img" aria-label="GITHUB">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="38" viewBox="0 0 160 38" role="img" aria-label="GITHUB">
   <defs>
-    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#06090F"/>
-      <stop offset="100%" stop-color="#0E1624"/>
+    <linearGradient id="navBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16110D"/>
+      <stop offset="100%" stop-color="#1E1711"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="151" height="37" rx="8" fill="url(#pillBg)" stroke="#22D3EE" stroke-opacity="0.38"/>
-  <circle cx="18" cy="19" r="3.5" fill="#22D3EE"/>
-  <text x="31" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#F1F5F9">GITHUB</text>
-  <text x="138" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#22D3EE">@DM</text>
+  <rect x="0.75" y="0.75" width="158.5" height="36.5" rx="8" fill="url(#navBg)" stroke="#C99B52" stroke-opacity="0.48"/>
+  <rect x="4" y="4" width="152" height="30" rx="5" fill="none" stroke="#C99B52" stroke-opacity="0.18"/>
+  <polygon points="18,16 21,19 18,22 15,19" fill="#D4A962"/>
+  <text x="84.0" y="23.5" text-anchor="middle" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif" font-size="12" font-weight="600" letter-spacing="2" fill="#F4EBDA">GITHUB</text>
 </svg>
