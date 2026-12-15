@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="216" viewBox="0 0 588 216" role="img" aria-label="GuestPulse AI — UZBEK NLP ANALYTICS">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06090F"/>
+      <stop offset="100%" stop-color="#0B111C"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="587" height="215" rx="12" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <!-- Left Accent Bar -->
+  <rect x="0.5" y="24" width="3" height="44" rx="1.5" fill="#F59E0B"/>
+
+  <!-- Header Row -->
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#F59E0B">SYS-03</text>
+  <text x="80" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#64748B">// UZBEK NLP ANALYTICS</text>
+
+  <rect x="496" y="18" width="66" height="22" rx="5" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.4"/>
+  <text x="529" y="32.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#F59E0B">ACTIVE</text>
+
+  <!-- Title & Description -->
+  <text x="28" y="74" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#F1F5F9">GuestPulse AI</text>
+  <text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Uzbek customer review sentiment &amp; business-aspect</text>
+  <text x="28" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">analytics engine with interactive KPI dashboard.</text>
+
+  <!-- Animated Vector Emblem -->
+  <g transform="translate(458, 66)" opacity="0.9">
+    <rect x="0" y="24" width="9" height="32" rx="2.5" fill="#F59E0B" fill-opacity="0.55">
+      <animate attributeName="height" values="18;38;18" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="38;18;38" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="15" y="10" width="9" height="46" rx="2.5" fill="#F59E0B">
+      <animate attributeName="height" values="46;20;46" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="10;36;10" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="30" y="18" width="9" height="38" rx="2.5" fill="#22D3EE">
+      <animate attributeName="height" values="26;48;26" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="30;8;30" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="45" y="28" width="9" height="28" rx="2.5" fill="#F59E0B" fill-opacity="0.75">
+      <animate attributeName="height" values="34;16;34" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="22;40;22" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="60" y="16" width="9" height="40" rx="2.5" fill="#10B981">
+      <animate attributeName="height" values="20;42;20" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="36;14;36" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Divider & Tags -->
+  <line x1="28" y1="152" x2="560" y2="152" stroke="#94A3B8" stroke-opacity="0.14"/>
+  <rect x="28" y="168" width="62" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
+  <text x="59.0" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">Python</text>
+  <rect x="98" y="168" width="56" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
+  <text x="126.0" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">NLP</text>
+  <rect x="162" y="168" width="62" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
+  <text x="193.0" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">TF-IDF</text>
+  <rect x="232" y="168" width="69" height="24" rx="5" fill="#0F172A" stroke="#1E293B"/>
+  <text x="266.5" y="183.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#94A3B8">FastAPI</text>
+  <text x="560" y="184" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#F59E0B">INSPECT &#8599;</text>
+</svg>
