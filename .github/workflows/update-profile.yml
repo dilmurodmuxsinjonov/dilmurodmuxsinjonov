@@ -24,20 +24,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate telemetry SVGs
+      - name: Generate portfolio and analytics SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python scripts/generate_telemetry.py
+        run: |
+          python scripts/build_v3_profile.py
+          python scripts/generate_telemetry.py
 
       - name: Commit and push updated SVGs
         run: |
-          if git diff --quiet assets/starry-v2-telemetry-dark.svg assets/starry-v2-telemetry-light.svg; then
-            echo "No telemetry changes detected."
+          if git diff --quiet assets/; then
+            echo "No profile changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/starry-v2-telemetry-dark.svg assets/starry-v2-telemetry-light.svg
-          git commit -m "chore(telemetry): update animated starry night profile telemetry SVGs"
+          git add assets/
+          git commit -m "chore(telemetry): update v3 portfolio and analytics SVGs"
           git push
