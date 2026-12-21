@@ -356,6 +356,7 @@
   <rect x="762" y="352" width="13" height="13" rx="3" fill="#30A14E"/>
   <rect x="762" y="368" width="13" height="13" rx="3" fill="#EBEDF0"/>
   <rect x="780" y="272" width="13" height="13" rx="3" fill="#EBEDF0"/>
+  <rect x="780" y="288" width="13" height="13" rx="3" fill="#EBEDF0"/>
 
   <!-- BOTTOM-RIGHT CARD: Contribution Streak -->
   <rect x="844" y="238" width="355" height="173" rx="14" fill="#FFFFFF" stroke="#C5881E" stroke-opacity="0.42"/>
